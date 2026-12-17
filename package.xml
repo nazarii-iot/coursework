@@ -1,0 +1,15 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>course38</name><version>1.0.0</version>
+  <description>Симуляційний стенд маршруту R10</description>
+  <maintainer email="nazarii.melnyk.ir.2024@lpnu.ua">Nazarii Melnyk</maintainer>
+  <license>All rights reserved</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rclpy</exec_depend><exec_depend>nav_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend><exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>std_srvs</exec_depend><exec_depend>std_msgs</exec_depend><exec_depend>tf2_ros_py</exec_depend>
+  <exec_depend>ardupilot_gz_bringup</exec_depend><exec_depend>ardupilot_gz_description</exec_depend>
+  <exec_depend>ardupilot_gz_gazebo</exec_depend><exec_depend>ros_gz_sim</exec_depend>
+  <exec_depend>ament_index_python</exec_depend><exec_depend>rviz2</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

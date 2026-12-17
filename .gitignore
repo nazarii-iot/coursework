@@ -1,0 +1,9 @@
+.work/
+results/
+*.zip
+__pycache__/
+.coverage
+.pytest_cache/
+build/
+install/
+log/

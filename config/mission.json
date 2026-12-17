@@ -1,0 +1,14 @@
+{
+  "offsets": [[5.2, 1.4], [8.05, 0.2], [8.2, -1.1], [5.8, -0.1], [5.15, 0.8]],
+  "resolution": 0.1, "margin": 0.8, "speed": 0.6, "tolerance": 0.2,
+  "planner": {"neighbors": 8, "heuristic_type": "diagonal", "weight": 1.0, "unknown_penalty": 1.0},
+  "height": 1.5, "critical": 0.55, "smoothing": "stable",
+  "data_timeout": 3, "plan_timeout": 8, "takeoff_timeout": 35,
+  "leg_timeout": 240, "mission_timeout": 720, "land_timeout": 40,
+  "ready_timeout": 75, "arm_timeout": 90, "state_timeout": 5, "service_timeout": 4,
+  "bridge_timeouts": {
+    "first_heartbeat": 40, "interval_ack": 3,
+    "command_ack": 2, "ack_poll": 0.3, "mode_heartbeat": 2
+  },
+  "path_tolerance": 0.25, "tracking_reserve": 0.25, "start": [0.0, 0.0], "obstacle": [1.25, 2.15]
+}

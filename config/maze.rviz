@@ -1,0 +1,46 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 42; 42; 45
+    Frame Rate: 20
+  Displays:
+    - Class: rviz_default_plugins/Map
+      Name: Карта LiDAR
+      Enabled: true
+      Alpha: 0.75
+      Topic:
+        Value: /map
+        Durability Policy: Volatile
+        Reliability Policy: Reliable
+    - Class: rviz_default_plugins/LaserScan
+      Name: Скан
+      Enabled: true
+      Topic:
+        Value: /scan
+        Reliability Policy: Best Effort
+      Style: Points
+      Size (Pixels): 4
+      Color Transformer: FlatColor
+      Color: 255; 80; 35
+    - Class: rviz_default_plugins/Path
+      Name: Шлях A*
+      Enabled: true
+      Topic:
+        Value: /planned_path
+        Durability Policy: Transient Local
+      Color: 30; 200; 245
+      Line Style: Billboards
+      Line Width: 0.06
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Scale: 30
+      X: -3
+      Y: 3
+Window Geometry:
+  Width: 1050
+  Height: 700
